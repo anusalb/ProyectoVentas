@@ -1,4 +1,7 @@
-def procesar_ventas(registro):
+#Anas Lechham Bernia
+
+
+procesar_ventas(registro):
     """
     Procesa un registro de venta válido.
     Aplica descuentos si el cliente es VIP o el monto es alto.
